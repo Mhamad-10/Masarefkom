@@ -12,7 +12,7 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace Masarefkom.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20250929224529_First")]
+    [Migration("20251008173401_First")]
     partial class First
     {
         /// <inheritdoc />

@@ -58,7 +58,7 @@ namespace Masarefkom.Controllers
             {
                 return Ok(new { Message = "تم تسجيل الدخول بنجاح " });
             }
-            return Unauthorized(new { Message = "فشل في تسجيل الدخول ,  تأكد من البيانات " });
+            return Unauthorized(new { Message = "كلمة المرور غير صحيحة ! " });
         }
     }
 }
